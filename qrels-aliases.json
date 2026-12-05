@@ -203,9 +203,6 @@
     "mmeb-visdoc-MMLongBench-doc-test"
   ],
   "mmeb-visdoc-MMLongBench-page-fixed.test": [
-    "mmeb-visdoc-MMLongBench-page-fixed-test"
-  ],
-  "mmeb-visdoc-MMLongBench-page.test": [
     "mmeb-visdoc-MMLongBench-page-test"
   ],
   "mmeb-visdoc-ViDoRe_arxivqa.test": [
@@ -263,9 +260,6 @@
     "mmeb-visdoc-ViDoSeek-doc-test"
   ],
   "mmeb-visdoc-ViDoSeek-page-fixed.test": [
-    "mmeb-visdoc-ViDoSeek-page-fixed-test"
-  ],
-  "mmeb-visdoc-ViDoSeek-page.test": [
     "mmeb-visdoc-ViDoSeek-page-test"
   ],
   "mmeb-visdoc-VisRAG_ArxivQA.train": [
