@@ -23,14 +23,6 @@ Qrels for various evaluations are stored in [`qrels/`](qrels/).
 Metadata is stored in [`qrels.json`](qrels.json) and aliases in [`qrels-aliases.json`](qrels-aliases.json).
 In the aliases file, the keys represent canonical topics.
 
-## M-BEIR
-
-M-BEIR topics and qrels share the canonical identifier `mbeir-<dataset>-task<N>.test`.
-For example, `mbeir-cirr-task7.test` identifies both [the CIRR topics](topics/topics.mbeir-cirr-task7.test.jsonl)
-and [the CIRR qrels](qrels/qrels.mbeir-cirr-task7.test.txt).
-The topic aliases `mbeir-cirr_task7.test` and `m-beir-cirr_task7-test` and the qrel alias
-`m-beir-cirr-task7` continue to resolve through their respective alias registries.
-
 ## Historical Notes
 
 ❗ At commit [`43add83`](https://github.com/castorini/eval/commit/43add835e20bd66b48f9a640be9bad95a4762d82) (2026/08/09), `topics-and-qrels/` was refactored into separate `topics/` and `qrels/` directories.
