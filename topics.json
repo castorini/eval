@@ -1003,68 +1003,68 @@
     "path": "topics.hc4-v1.0-zh.test.title.tsv",
     "reader_class": "io.anserini.search.topicreader.TsvIntTopicReader"
   },
-  "mbeir-cirr_task7.test": {
-    "path": "topics.mbeir-cirr_task7.test.jsonl",
+  "mbeir-cirr-task7.test": {
+    "path": "topics.mbeir-cirr-task7.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-edis_task2.test": {
-    "path": "topics.mbeir-edis_task2.test.jsonl",
+  "mbeir-edis-task2.test": {
+    "path": "topics.mbeir-edis-task2.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-fashion200k_task0.test": {
-    "path": "topics.mbeir-fashion200k_task0.test.jsonl",
+  "mbeir-fashion200k-task0.test": {
+    "path": "topics.mbeir-fashion200k-task0.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-fashion200k_task3.test": {
-    "path": "topics.mbeir-fashion200k_task3.test.jsonl",
+  "mbeir-fashion200k-task3.test": {
+    "path": "topics.mbeir-fashion200k-task3.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-fashioniq_task7.test": {
-    "path": "topics.mbeir-fashioniq_task7.test.jsonl",
+  "mbeir-fashioniq-task7.test": {
+    "path": "topics.mbeir-fashioniq-task7.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-infoseek_task6.test": {
-    "path": "topics.mbeir-infoseek_task6.test.jsonl",
+  "mbeir-infoseek-task6.test": {
+    "path": "topics.mbeir-infoseek-task6.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-infoseek_task8.test": {
-    "path": "topics.mbeir-infoseek_task8.test.jsonl",
+  "mbeir-infoseek-task8.test": {
+    "path": "topics.mbeir-infoseek-task8.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-mscoco_task0.test": {
-    "path": "topics.mbeir-mscoco_task0.test.jsonl",
+  "mbeir-mscoco-task0.test": {
+    "path": "topics.mbeir-mscoco-task0.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-mscoco_task3.test": {
-    "path": "topics.mbeir-mscoco_task3.test.jsonl",
+  "mbeir-mscoco-task3.test": {
+    "path": "topics.mbeir-mscoco-task3.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-nights_task4.test": {
-    "path": "topics.mbeir-nights_task4.test.jsonl",
+  "mbeir-nights-task4.test": {
+    "path": "topics.mbeir-nights-task4.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-oven_task6.test": {
-    "path": "topics.mbeir-oven_task6.test.jsonl",
+  "mbeir-oven-task6.test": {
+    "path": "topics.mbeir-oven-task6.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-oven_task8.test": {
-    "path": "topics.mbeir-oven_task8.test.jsonl",
+  "mbeir-oven-task8.test": {
+    "path": "topics.mbeir-oven-task8.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-visualnews_task0.test": {
-    "path": "topics.mbeir-visualnews_task0.test.jsonl",
+  "mbeir-visualnews-task0.test": {
+    "path": "topics.mbeir-visualnews-task0.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-visualnews_task3.test": {
-    "path": "topics.mbeir-visualnews_task3.test.jsonl",
+  "mbeir-visualnews-task3.test": {
+    "path": "topics.mbeir-visualnews-task3.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-webqa_task1.test": {
-    "path": "topics.mbeir-webqa_task1.test.jsonl",
+  "mbeir-webqa-task1.test": {
+    "path": "topics.mbeir-webqa-task1.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
-  "mbeir-webqa_task2.test": {
-    "path": "topics.mbeir-webqa_task2.test.jsonl",
+  "mbeir-webqa-task2.test": {
+    "path": "topics.mbeir-webqa-task2.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.JsonStringTopicReader"
   },
   "microblog2011": {

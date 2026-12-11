@@ -467,52 +467,68 @@
   "hc4-v1.0-zh.test.title": [
     "hc4-v1.0-zh-test-title"
   ],
-  "mbeir-cirr_task7.test": [
+  "mbeir-cirr-task7.test": [
+    "mbeir-cirr_task7.test",
     "m-beir-cirr_task7-test"
   ],
-  "mbeir-edis_task2.test": [
+  "mbeir-edis-task2.test": [
+    "mbeir-edis_task2.test",
     "m-beir-edis_task2-test"
   ],
-  "mbeir-fashion200k_task0.test": [
+  "mbeir-fashion200k-task0.test": [
+    "mbeir-fashion200k_task0.test",
     "m-beir-fashion200k_task0-test"
   ],
-  "mbeir-fashion200k_task3.test": [
+  "mbeir-fashion200k-task3.test": [
+    "mbeir-fashion200k_task3.test",
     "m-beir-fashion200k_task3-test"
   ],
-  "mbeir-fashioniq_task7.test": [
+  "mbeir-fashioniq-task7.test": [
+    "mbeir-fashioniq_task7.test",
     "m-beir-fashioniq_task7-test"
   ],
-  "mbeir-infoseek_task6.test": [
+  "mbeir-infoseek-task6.test": [
+    "mbeir-infoseek_task6.test",
     "m-beir-infoseek_task6-test"
   ],
-  "mbeir-infoseek_task8.test": [
+  "mbeir-infoseek-task8.test": [
+    "mbeir-infoseek_task8.test",
     "m-beir-infoseek_task8-test"
   ],
-  "mbeir-mscoco_task0.test": [
+  "mbeir-mscoco-task0.test": [
+    "mbeir-mscoco_task0.test",
     "m-beir-mscoco_task0-test"
   ],
-  "mbeir-mscoco_task3.test": [
+  "mbeir-mscoco-task3.test": [
+    "mbeir-mscoco_task3.test",
     "m-beir-mscoco_task3-test"
   ],
-  "mbeir-nights_task4.test": [
+  "mbeir-nights-task4.test": [
+    "mbeir-nights_task4.test",
     "m-beir-nights_task4-test"
   ],
-  "mbeir-oven_task6.test": [
+  "mbeir-oven-task6.test": [
+    "mbeir-oven_task6.test",
     "m-beir-oven_task6-test"
   ],
-  "mbeir-oven_task8.test": [
+  "mbeir-oven-task8.test": [
+    "mbeir-oven_task8.test",
     "m-beir-oven_task8-test"
   ],
-  "mbeir-visualnews_task0.test": [
+  "mbeir-visualnews-task0.test": [
+    "mbeir-visualnews_task0.test",
     "m-beir-visualnews_task0-test"
   ],
-  "mbeir-visualnews_task3.test": [
+  "mbeir-visualnews-task3.test": [
+    "mbeir-visualnews_task3.test",
     "m-beir-visualnews_task3-test"
   ],
-  "mbeir-webqa_task1.test": [
+  "mbeir-webqa-task1.test": [
+    "mbeir-webqa_task1.test",
     "m-beir-webqa_task1-test"
   ],
-  "mbeir-webqa_task2.test": [
+  "mbeir-webqa-task2.test": [
+    "mbeir-webqa_task2.test",
     "m-beir-webqa_task2-test"
   ],
   "microblog2011": [
