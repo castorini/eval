@@ -187,6 +187,54 @@
   "hc4-v1.0-zh.test": [
     "hc4-v1.0-zh-test"
   ],
+  "mbeir-cirr-task7.test": [
+    "m-beir-cirr-task7"
+  ],
+  "mbeir-edis-task2.test": [
+    "m-beir-edis-task2"
+  ],
+  "mbeir-fashion200k-task0.test": [
+    "m-beir-fashion200k-task0"
+  ],
+  "mbeir-fashion200k-task3.test": [
+    "m-beir-fashion200k-task3"
+  ],
+  "mbeir-fashioniq-task7.test": [
+    "m-beir-fashioniq-task7"
+  ],
+  "mbeir-infoseek-task6.test": [
+    "m-beir-infoseek-task6"
+  ],
+  "mbeir-infoseek-task8.test": [
+    "m-beir-infoseek-task8"
+  ],
+  "mbeir-mscoco-task0.test": [
+    "m-beir-mscoco-task0"
+  ],
+  "mbeir-mscoco-task3.test": [
+    "m-beir-mscoco-task3"
+  ],
+  "mbeir-nights-task4.test": [
+    "m-beir-nights-task4"
+  ],
+  "mbeir-oven-task6.test": [
+    "m-beir-oven-task6"
+  ],
+  "mbeir-oven-task8.test": [
+    "m-beir-oven-task8"
+  ],
+  "mbeir-visualnews-task0.test": [
+    "m-beir-visualnews-task0"
+  ],
+  "mbeir-visualnews-task3.test": [
+    "m-beir-visualnews-task3"
+  ],
+  "mbeir-webqa-task1.test": [
+    "m-beir-webqa-task1"
+  ],
+  "mbeir-webqa-task2.test": [
+    "m-beir-webqa-task2"
+  ],
   "microblog2011": [
     "mb11"
   ],
