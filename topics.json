@@ -828,28 +828,28 @@
     "reader_class": "io.anserini.search.topicreader.TsvIntTopicReader"
   },
   "dpr.curated.test": {
-    "path": "topics.dpr.curated.test.txt",
+    "path": "topics.dpr.curated.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.nq.dev": {
-    "path": "topics.dpr.nq.dev.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.dpr.nq.dev.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.nq.test": {
-    "path": "topics.dpr.nq.test.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.dpr.nq.test.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.squad.test": {
-    "path": "topics.dpr.squad.test.txt",
+    "path": "topics.dpr.squad.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.trivia.dev": {
-    "path": "topics.dpr.trivia.dev.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.dpr.trivia.dev.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.trivia.test": {
-    "path": "topics.dpr.trivia.test.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.dpr.trivia.test.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "dpr.trivia.test.gar-t5.all": {
     "path": "topics.dpr.trivia.test.gar-t5.all.tsv",
@@ -868,7 +868,7 @@
     "reader_class": "io.anserini.search.topicreader.TsvIntTopicReader"
   },
   "dpr.wq.test": {
-    "path": "topics.dpr.wq.test.txt",
+    "path": "topics.dpr.wq.test.jsonl",
     "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "epidemic-qa.consumer.prelim": {
@@ -1780,12 +1780,12 @@
     "reader_class": "io.anserini.search.topicreader.TsvIntTopicReader"
   },
   "nq.dev": {
-    "path": "topics.nq.dev.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.nq.dev.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "nq.test": {
-    "path": "topics.nq.test.txt",
-    "reader_class": "io.anserini.search.topicreader.DprNqTopicReader"
+    "path": "topics.nq.test.jsonl",
+    "reader_class": "io.anserini.search.topicreader.DprJsonlTopicReader"
   },
   "nq.test.gar-t5.all": {
     "path": "topics.nq.test.gar-t5.all.tsv",
