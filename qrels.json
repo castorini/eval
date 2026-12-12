@@ -251,5 +251,11 @@
   "web.151-200": "qrels.web.151-200.txt",
   "web.201-250": "qrels.web.201-250.txt",
   "web.251-300": "qrels.web.251-300.txt",
-  "web.51-100": "qrels.web.51-100.txt"
+  "web.51-100": "qrels.web.51-100.txt",
+  "wikipedia-dpr-100w.dpr.curated.test": "qrels.wikipedia-dpr-100w.dpr.curated.test.txt",
+  "wikipedia-dpr-100w.dpr.nq.test": "qrels.wikipedia-dpr-100w.dpr.nq.test.txt",
+  "wikipedia-dpr-100w.dpr.squad.test": "qrels.wikipedia-dpr-100w.dpr.squad.test.txt",
+  "wikipedia-dpr-100w.dpr.trivia.test": "qrels.wikipedia-dpr-100w.dpr.trivia.test.txt",
+  "wikipedia-dpr-100w.dpr.wq.test": "qrels.wikipedia-dpr-100w.dpr.wq.test.txt",
+  "wikipedia-dpr-100w.nq.test": "qrels.wikipedia-dpr-100w.nq.test.txt"
 }
